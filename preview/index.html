@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="theme-color" content="#1b0b33" />
+<title>BEAR BOMBZ</title>
+  <script type="module" crossorigin src="/bear-bombz-play/preview/assets/index-wr-wmmeF.js"></script>
+  <link rel="stylesheet" crossorigin href="/bear-bombz-play/preview/assets/index-BkUjMci3.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="flash"></div>
+<div id="hud" hidden>
+  <div id="board"></div>
+  <div id="clock">2:00</div>
+  <button id="mute" class="icon" type="button" aria-label="Sound"></button>
+  <div id="feed" aria-live="polite"></div>
+  <div id="joyL" class="stick"><div class="base"><div class="knob" id="joyLKnob"></div></div><span class="lbl">MOVE</span></div>
+  <div id="lookHint">DRAG TO AIM · TAP TO THROW</div>
+  <div id="btns">
+    <div id="ammo"><i></i><i></i><i></i></div>
+    <button id="throw" type="button"><span>THROW</span></button>
+    <button id="jump" type="button"><span>JUMP</span></button>
+  </div>
+</div>
+<section id="title" class="screen">
+  <div class="panel">
+    <h1>BEAR<br/>BOMBZ</h1>
+    <p class="lede">Lob bombs. Launch bears. Most hits in 2 minutes wins.</p>
+    <button class="cta" id="play" type="button" disabled>LOADING…</button>
+    <button class="cta cta2" id="playOnline" type="button" hidden>PLAY ONLINE</button>
+    <p class="hint touch">Left stick: move · Drag right side: aim · Tap or THROW: lob a bomb · JUMP for ramps</p>
+    <p class="hint desk">WASD move · Mouse aim · Click throw · Space jump</p>
+  </div>
+</section>
+<section id="online" class="screen" hidden>
+  <div class="panel on">
+    <h2>PLAY ONLINE</h2>
+    <div id="onWake" class="wake" hidden><span class="spin"></span><span id="onWakeTxt">Waking up the server…</span></div>
+    <div id="onMenu" hidden>
+      <input id="onName" maxlength="12" placeholder="YOUR NAME" autocomplete="off" />
+      <button class="cta" id="onQuick" type="button">QUICK PLAY</button>
+      <div class="onrow"><button class="cta2" id="onCreate" type="button">CREATE ROOM</button>
+        <label class="sel">BEARS <select id="onSize"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label></div>
+      <div class="onrow"><input id="onCode" maxlength="4" placeholder="CODE" autocomplete="off" /><button class="cta2" id="onJoin" type="button">JOIN</button></div>
+    </div>
+    <div id="onRoom" hidden>
+      <p class="code">ROOM CODE <b id="onRoomCode">----</b></p>
+      <ol id="onSeats"></ol>
+      <p id="onStatus" class="status"></p>
+      <div class="onrow" id="onHost"><label class="sel">BEARS <select id="onRoomSize"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+        <button class="cta" id="onStart" type="button">START</button></div>
+      <button class="cta2" id="onCopy" type="button">COPY INVITE LINK</button>
+    </div>
+    <p id="onErr" class="err"></p>
+    <button class="back" id="onBack" type="button">‹ BACK</button>
+  </div>
+</section>
+<section id="over" class="screen" hidden>
+  <div class="panel">
+    <h2 id="winTitle">YOU WIN!</h2>
+    <ol id="final"></ol>
+    <p id="overNote" class="status" hidden></p>
+    <button class="cta" id="again" type="button">PLAY AGAIN</button>
+  </div>
+</section>
+</body>
+</html>
