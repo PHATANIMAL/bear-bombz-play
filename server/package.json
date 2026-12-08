@@ -1,0 +1,13 @@
+{
+  "name": "bear-bombz-server",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@colyseus/core": "~0.16.26",
+    "@colyseus/ws-transport": "~0.16.5",
+    "@dimforge/rapier3d-compat": "^0.21.0"
+  }
+}
