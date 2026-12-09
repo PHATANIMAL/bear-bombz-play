@@ -6,8 +6,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="theme-color" content="#1b0b33" />
 <title>BEAR BOMBZ</title>
-  <script type="module" crossorigin src="/bear-bombz-play/preview/assets/index-wr-wmmeF.js"></script>
-  <link rel="stylesheet" crossorigin href="/bear-bombz-play/preview/assets/index-BkUjMci3.css">
+  <script type="module" crossorigin src="./assets/index-Dm4wA8hY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DrWXYBZ2.css">
 </head>
 <body>
 <canvas id="cv"></canvas>
@@ -17,10 +17,11 @@
   <div id="clock">2:00</div>
   <button id="mute" class="icon" type="button" aria-label="Sound"></button>
   <div id="feed" aria-live="polite"></div>
+  <div id="reticle" class="off"><i></i></div>
   <div id="joyL" class="stick"><div class="base"><div class="knob" id="joyLKnob"></div></div><span class="lbl">MOVE</span></div>
-  <div id="lookHint">DRAG TO AIM · TAP TO THROW</div>
+  <div id="lookHint">DRAG TO AIM · TAP ANYWHERE TO THROW</div>
   <div id="btns">
-    <div id="ammo"><i></i><i></i><i></i></div>
+    <div id="ammo"><span class="bomb"></span><b id="ammoN">10</b></div>
     <button id="throw" type="button"><span>THROW</span></button>
     <button id="jump" type="button"><span>JUMP</span></button>
   </div>
@@ -31,8 +32,8 @@
     <p class="lede">Lob bombs. Launch bears. Most hits in 2 minutes wins.</p>
     <button class="cta" id="play" type="button" disabled>LOADING…</button>
     <button class="cta cta2" id="playOnline" type="button" hidden>PLAY ONLINE</button>
-    <p class="hint touch">Left stick: move · Drag right side: aim · Tap or THROW: lob a bomb · JUMP for ramps</p>
-    <p class="hint desk">WASD move · Mouse aim · Click throw · Space jump</p>
+    <p class="hint touch">Left stick: move · Drag: aim at the crosshair · Tap anywhere: throw · JUMP (twice for a double jump)</p>
+    <p class="hint desk">WASD move · Mouse aim · Click throw · Space jump (twice = double jump)</p>
   </div>
 </section>
 <section id="online" class="screen" hidden>
